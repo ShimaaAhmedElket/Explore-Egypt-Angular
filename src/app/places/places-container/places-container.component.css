@@ -1,0 +1,17 @@
+section {
+  max-width: 85rem;
+  margin: 2rem auto;
+  padding: 1rem;
+  border: 2px solid rgba(253, 250, 232, 0.6);
+  border-radius: 8px;
+}
+
+section h2 {
+  font-family: "Merriweather", sans-serif;
+  font-size: 3rem;
+  margin: 0;
+  padding: 0;
+  margin-bottom: 1rem;
+  color: rgba(235, 226, 46, 0.6);
+  text-align: center;
+}
